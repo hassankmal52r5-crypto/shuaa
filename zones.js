@@ -259,29 +259,90 @@ window.CL3Z={create:create};
 
 
 /* ===== 3D zone points ===== */
-window.CLZ3={"chest":{"v":{"a":0,"p":0,"f":[0,0.4,0],"zm":2.7},"pt":{"clavjl":[-0.0649,0.5756,-0.0727,"F"],"clavjr":[0.0649,0.5756,-0.0727,"F"],"notch":[0.0,0.5622,-0.0566,"F"],"sternalangle":[0.0,0.4895,-0.0179,"F"],"latt5l":[-0.1468,0.4769,-0.0274,"F"],"latt5r":[0.1468,0.4769,-0.0274,"F"],"midsternum":[0.0,0.4059,-0.0,"F"],"t7":[0.0,0.2924,0.0023,"F"],"maxil":[-0.1494,0.3518,-0.0855,"F"],"maxir":[0.1494,0.3518,-0.0855,"F"]}},"abdomen":{"v":{"a":0,"p":0,"f":[0,0.12,0],"zm":3.6},"pt":{"lcm":[0.0,0.2654,-0.0009,"F"],"ruq":[-0.0551,0.2192,-0.006,"F"],"luq":[0.0551,0.2192,-0.006,"F"],"umbilicus":[0.0095,0.1871,-0.0018,"F"],"crest":[0.0,0.1574,-0.1989,"F"],"asis":[0.0,0.1056,-0.0013,"F"],"suprapubic":[0.0,0.0328,-0.0105,"F"]}},"pelvis":{"v":{"a":0,"p":0,"f":[0,0.02,0],"zm":3.4},"pt":{"crest":[0.0,0.1676,-0.001,"F"],"asisl":[-0.1145,0.1354,-0.03,"F"],"asisr":[0.1145,0.1354,-0.03,"F"],"sacrum":[0.0,0.0793,-0.009,"B"],"midlow":[0.0,0.0113,-0.0191,"F"],"symph":[0.0198,-0.0408,-0.083,"F"],"coccyx":[-0.0229,-0.0562,-0.1621,"B"],"trochl":[-0.1619,0.0035,-0.0498,"F"],"trochr":[0.1619,0.0035,-0.0498,"F"],"groinl":[-0.0609,-0.0394,-0.0365,"F"],"groinr":[0.0609,-0.0394,-0.0365,"F"]}},"neck":{"v":{"a":0,"p":0,"f":[0,0.65,0],"zm":6},"pt":{"mouth":[0.0,0.7103,0.0274,"F"],"c4":[0.0,0.6519,-0.0233,"F"],"notch":[0.0,0.586,-0.0604,"F"]}},"head":{"v":{"a":-1.5707963267948966,"p":0,"f":[0,0.77,-0.03],"zm":4.4},"pt":{"vertex":[0.0241,0.8789,-0.0528,"L"],"forehead":[0.0454,0.8375,-0.0077,"L"],"glabella":[0.0121,0.7786,0.0115,"L"],"nasion":[0.0144,0.7451,0.0211,"L"],"orbit":[0.0562,0.7395,-0.0101,"L"],"zygoma":[0.0586,0.7273,-0.022,"L"],"nasal":[0.0177,0.7357,0.022,"L"],"acanthion":[0.0229,0.7077,0.0139,"L"],"mouth":[0.0365,0.6907,-0.0031,"L"],"menti":[0.0249,0.6632,-0.009,"L"],"mandangle":[0.0373,0.6661,-0.0408,"L"],"eam":[0.0694,0.7287,-0.0741,"L"],"sella":[0.0777,0.763,-0.0825,"L"],"aboveeam":[0.0763,0.7753,-0.0801,"L"],"mastoid":[0.0632,0.7021,-0.1041,"L"]}},"shoulder":{"v":{"a":0,"p":0,"f":[-0.12,0.53,0],"zm":5},"pt":{"scj":[-0.0224,0.5672,-0.0567,"F"],"clavmid":[-0.088,0.5885,-0.0916,"F"],"acj":[-0.18,0.5795,-0.0825,"F"],"coracoid":[-0.1557,0.5351,-0.0479,"F"],"humhead":[-0.2116,0.5419,-0.0613,"F"],"axilla":[-0.1433,0.4654,-0.0211,"F"],"scapmed":[-0.047,0.4972,-0.2171,"B"]}},"arm":{"v":{"a":0,"p":0,"f":[-0.36,0.36,0],"zm":2.6},"pt":{"humhead":[-0.2116,0.5419,-0.0613,"F"],"hummid":[-0.2755,0.4754,-0.0866,"F"],"armdist":[-0.3363,0.41,-0.0811,"F"],"epilat":[-0.372,0.3823,-0.0886,"F"],"epimed":[-0.3269,0.361,-0.0708,"F"],"elbowmid":[-0.368,0.3624,-0.0633,"F"],"foreprox":[-0.3987,0.3353,-0.0327,"F"],"foremid":[-0.4278,0.2839,0.015,"F"],"wrist":[-0.4861,0.2185,0.1226,"F"]}},"hand":{"v":{"a":0,"p":0,"f":[-0.53,0.13,0],"zm":6.5},"pt":{"pip":[-0.5543,0.0874,0.2239,"F"],"thumbip":[-0.5186,0.1177,0.2393,"F"],"mcp1":[-0.5159,0.1351,0.2227,"F"],"mc1base":[-0.4991,0.1689,0.1594,"F"],"mc2head":[-0.5235,0.1188,0.2437,"F"],"mc3head":[-0.5493,0.0887,0.222,"F"],"mc5head":[-0.5568,0.1103,0.2024,"F"],"carpr":[-0.5083,0.1703,0.1781,"F"],"carpm":[-0.5159,0.1682,0.1884,"F"],"carpu":[-0.5285,0.1767,0.1717,"F"],"styr":[-0.4739,0.1798,0.1792,"F"],"stym":[-0.5025,0.186,0.164,"F"],"styu":[-0.5212,0.1939,0.1407,"F"]}},"leg":{"v":{"a":0,"p":0,"f":[0.12,-0.43,0],"zm":2.7},"pt":{"femmid":[0.1103,-0.2308,-0.0285,"F"],"patella":[0.1186,-0.4505,-0.1185,"F"],"kneeline":[0.1177,-0.4813,-0.1203,"F"],"fibhead":[0.1535,-0.5134,-0.0886,"F"],"tibmid":[0.1585,-0.6066,-0.0951,"F"]}},"foot":{"v":{"a":2.2707963267948967,"p":0.5,"f":[-0.2,-0.8,-0.05],"zm":4.2},"pt":{"mtp1":[-0.1803,-0.8439,0.0196,"T"],"mtp3":[-0.2007,-0.8477,0.0209,"T"],"midfoot":[-0.1941,-0.8103,-0.0459,"T"],"subtalar":[-0.2381,-0.852,-0.1177,"R"],"heel":[-0.2009,-0.842,-0.1892,"B"],"malmid":[-0.2002,-0.7916,-0.0714,"F"],"malled":[-0.1672,-0.8205,-0.1086,"L"],"mallat":[-0.2386,-0.822,-0.1148,"R"]}}};
+window.CLZ3={"chest":{"v":{"a":0,"p":0,"f":[0,0.4,0],"zm":2.7},"pt":{"clavjl":[-0.0649,0.5756,-0.0727,"F"],"clavjr":[0.0649,0.5756,-0.0727,"F"],"notch":[0,0.5622,-0.0566,"F"],"sternalangle":[0,0.4895,-0.0179,"F"],"latt5l":[-0.1468,0.455,-0.0274,"F"],"latt5r":[0.1468,0.455,-0.0274,"F"],"midsternum":[0,0.45,0,"F"],"t7":[0,0.4,0.0023,"F"],"maxil":[-0.1494,0.39,-0.0855,"F"],"maxir":[0.1494,0.39,-0.0855,"F"]}},"abdomen":{"v":{"a":0,"p":0,"f":[0,0.12,0],"zm":3.6},"pt":{"lcm":[0,0.2654,-0.0009,"F"],"ruq":[-0.0551,0.2192,-0.006,"F"],"luq":[0.0551,0.2192,-0.006,"F"],"umbilicus":[0.0095,0.1871,-0.0018,"F"],"crest":[0,0.1574,-0.1989,"F"],"asis":[0,0.1056,-0.0013,"F"],"suprapubic":[0,-0.015,-0.0105,"F"]}},"pelvis":{"v":{"a":0,"p":0,"f":[0,0.02,0],"zm":3.4},"pt":{"crest":[0,0.1676,-0.001,"F"],"asisl":[-0.1145,0.105,-0.03,"F"],"asisr":[0.1145,0.105,-0.03,"F"],"sacrum":[0,0.1,-0.009,"B"],"midlow":[0,0.05,-0.0191,"F"],"symph":[0.0198,-0.02,-0.083,"F"],"coccyx":[-0.0229,-0.0562,-0.1621,"B"],"trochl":[-0.1619,0,-0.0498,"F"],"trochr":[0.1619,0,-0.0498,"F"],"groinl":[-0.0609,0.02,-0.0365,"F"],"groinr":[0.0609,0.02,-0.0365,"F"]}},"neck":{"v":{"a":0,"p":0,"f":[0,0.65,0],"zm":6},"pt":{"mouth":[0,0.69,0.0274,"F"],"c4":[0,0.635,-0.0233,"F"],"notch":[0,0.5622,-0.0604,"F"]}},"head":{"v":{"a":-1.5707963267948966,"p":0,"f":[0,0.77,-0.03],"zm":4.4},"pt":{"vertex":[0.0241,0.8789,-0.0528,"L"],"forehead":[0.0454,0.8375,-0.0077,"L"],"glabella":[0.0121,0.7786,0.0115,"L"],"nasion":[0.0144,0.7451,0.0211,"L"],"orbit":[0.0562,0.7395,-0.0101,"L"],"zygoma":[0.0586,0.7273,-0.022,"L"],"nasal":[0.0177,0.7357,0.022,"L"],"acanthion":[0.0229,0.7077,0.0139,"L"],"mouth":[0.0365,0.6907,-0.0031,"L"],"menti":[0.0249,0.6632,-0.009,"L"],"mandangle":[0.0373,0.6661,-0.0408,"L"],"eam":[0.0694,0.7287,-0.0741,"L"],"sella":[0.0777,0.763,-0.0825,"L"],"aboveeam":[0.0763,0.7753,-0.0801,"L"],"mastoid":[0.0632,0.7021,-0.1041,"L"]}},"shoulder":{"v":{"a":0,"p":0,"f":[-0.12,0.53,0],"zm":5},"pt":{"scj":[-0.0224,0.5672,-0.0567,"F"],"clavmid":[-0.088,0.5885,-0.0916,"F"],"acj":[-0.18,0.5795,-0.0825,"F"],"coracoid":[-0.1557,0.5351,-0.0479,"F"],"humhead":[-0.2116,0.5419,-0.0613,"F"],"axilla":[-0.1433,0.4654,-0.0211,"F"],"scapmed":[-0.047,0.4972,-0.2171,"B"]}},"arm":{"v":{"a":0,"p":0,"f":[-0.36,0.36,0],"zm":2.6},"pt":{"humhead":[-0.2116,0.5419,-0.0613,"F"],"hummid":[-0.2755,0.4754,-0.0866,"F"],"armdist":[-0.3363,0.41,-0.0811,"F"],"epilat":[-0.372,0.3823,-0.0886,"F"],"epimed":[-0.3269,0.361,-0.0708,"F"],"elbowmid":[-0.368,0.3624,-0.0633,"F"],"foreprox":[-0.3987,0.3353,-0.0327,"F"],"foremid":[-0.4278,0.2839,0.015,"F"],"wrist":[-0.4861,0.2185,0.1226,"F"]}},"hand":{"v":{"a":0,"p":0,"f":[-0.53,0.13,0],"zm":6.5},"pt":{"pip":[-0.5543,0.0874,0.2239,"F"],"thumbip":[-0.5186,0.1177,0.2393,"F"],"mcp1":[-0.5159,0.1351,0.2227,"F"],"mc1base":[-0.4991,0.1689,0.1594,"F"],"mc2head":[-0.5235,0.1188,0.2437,"F"],"mc3head":[-0.5493,0.0887,0.222,"F"],"mc5head":[-0.5568,0.1103,0.2024,"F"],"carpr":[-0.5083,0.1703,0.1781,"F"],"carpm":[-0.5159,0.1682,0.1884,"F"],"carpu":[-0.5285,0.1767,0.1717,"F"],"styr":[-0.4739,0.1798,0.1792,"F"],"stym":[-0.5025,0.186,0.164,"F"],"styu":[-0.5212,0.1939,0.1407,"F"]}},"leg":{"v":{"a":0,"p":0,"f":[0.12,-0.43,0],"zm":2.7},"pt":{"femmid":[0.1103,-0.205,-0.0285,"F"],"patella":[0.1186,-0.375,-0.1185,"F"],"kneeline":[0.1177,-0.405,-0.1203,"F"],"fibhead":[0.1535,-0.425,-0.0886,"F"],"tibmid":[0.1585,-0.6066,-0.0951,"F"]}},"foot":{"v":{"a":2.2707963267948967,"p":0.5,"f":[-0.2,-0.8,-0.05],"zm":4.2},"pt":{"mtp1":[-0.1803,-0.8439,0.0196,"T"],"mtp3":[-0.2007,-0.8477,0.0209,"T"],"midfoot":[-0.1941,-0.8103,-0.0459,"T"],"subtalar":[-0.2381,-0.852,-0.1177,"R"],"heel":[-0.2009,-0.842,-0.1892,"B"],"malmid":[-0.2002,-0.7916,-0.0714,"F"],"malled":[-0.1672,-0.8205,-0.1086,"L"],"mallat":[-0.2386,-0.822,-0.1148,"R"]}}};
 
 /* ===== 3D zone picker (Clark Pos body mesh, loaded from clark-pos mesh.js) ===== */
-window.Z3W=function(key){
+/* view from the projection name: F=front (AP), B=back (PA: beam enters the back), L=side, OF/OB=oblique from front/back */
+window.CLVW=function(pid){var p=null,D=window.CLD||[];for(var i=0;i<D.length;i++)if(D[i].id===pid){p=D[i];break}
+ var n=((p&&p.n)||"")+" "+pid,lo=n.toLowerCase(),ob=/oblique/.test(lo),lat=/(^|[^a-z])lat([^a-z]|$)|lateral/.test(lo);
+ var ap=/antero-posterior|(^|[^a-z])ap([^a-z]|$)|posterior oblique|fronto-occipital|frontal-occipital|towne/.test(lo);
+ var pa=/postero-anterior|posterior\W+anterior|(^|[^a-z])pa([^a-z]|$)|anterior oblique|(^|[^a-z])(rao|lao)([^a-z]|$)|occipito|waters|caldwell|dorsi-?palmar/.test(lo);
+ if(pid==="chest-apices")pa=true;
+ if(lo.indexOf("posterior oblique")>-1)pa=false;
+ var k;if(lat)k="L";else if(pa&&!ap)k=ob?"OB":"B";else k=ob?"OF":"F";
+ return k};
+window.CLVN={F:"منظر من قدّام (AP)",B:"منظر من ورا (PA): الشعاع بيدخل من الضهر",L:"منظر جانبي",OF:"منظر مائل من قدّام",OB:"منظر مائل من ورا (الشعاع بيدخل من الضهر)"};
+(function(){
+var G=null;
+function geo(){if(G)return G;var M=window.CLM,raw=atob(M.b64||M.b),u8=new Uint8Array(raw.length);for(var i=0;i<raw.length;i++)u8[i]=raw.charCodeAt(i);
+ var n=M.n,t=M.t,q=new Int16Array(u8.buffer,0,n*3),idx=new Uint16Array(u8.buffer.slice(n*7,n*7+t*6)),pos=new Float32Array(n*3),nor=new Float32Array(n*3);
+ for(i=0;i<n*3;i++)pos[i]=q[i]*M.s;
+ for(i=0;i<t;i++){var a=idx[i*3]*3,b=idx[i*3+1]*3,c=idx[i*3+2]*3,ux=pos[b]-pos[a],uy=pos[b+1]-pos[a+1],uz=pos[b+2]-pos[a+2],vx=pos[c]-pos[a],vy=pos[c+1]-pos[a+1],vz=pos[c+2]-pos[a+2],nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,nz=ux*vy-uy*vx;
+  [a,b,c].forEach(function(k){nor[k]+=nx;nor[k+1]+=ny;nor[k+2]+=nz})}
+ for(i=0;i<n;i++){var l=Math.hypot(nor[i*3],nor[i*3+1],nor[i*3+2])||1;nor[i*3]/=l;nor[i*3+1]/=l;nor[i*3+2]/=l}
+ G={n:n,t:t,pos:pos,nor:nor,idx:idx};return G}
+/* hits of a line parallel to axis o (0=x,1=y,2=z) through the other two coordinates u,v (in axis order); sorted high to low, merged */
+function hits(o,u,v,lim){var g=geo(),P=g.pos,I=g.idx,A=(o+1)%3,B=(o+2)%3,out=[];
+ for(var i=0;i<g.t;i++){var a=I[i*3]*3,b=I[i*3+1]*3,c=I[i*3+2]*3,ax=P[a+A],ay=P[a+B],bx=P[b+A],by=P[b+B],cx=P[c+A],cy=P[c+B];
+  var d=(by-cy)*(ax-cx)+(cx-bx)*(ay-cy);if(Math.abs(d)<1e-12)continue;var l1=((by-cy)*(u-cx)+(cx-bx)*(v-cy))/d,l2=((cy-ay)*(u-cx)+(ax-cx)*(v-cy))/d,l3=1-l1-l2;
+  if(l1<0||l2<0||l3<0)continue;out.push(l1*P[a+o]+l2*P[b+o]+l3*P[c+o])}
+ out.sort(function(x,y){return y-x});var m=[];out.forEach(function(h){if(!m.length||m[m.length-1]-h>.006)m.push(h)});return m}
+function zh(x,y){return hits(2,x,y)}
+function nearN(p){var g=geo(),P=g.pos,best=1e9,bi=0;for(var i=0;i<g.n;i++){var dx=P[i*3]-p[0],dy=P[i*3+1]-p[1],dz=P[i*3+2]-p[2],d=dx*dx+dy*dy+dz*dz;if(d<best){best=d;bi=i}}
+ return[g.nor[bi*3],g.nor[bi*3+1],g.nor[bi*3+2]]}
+var TORSO_K={chest:1,abdomen:1,pelvis:1,neck:1,shoulder:1,leg:1};var TORSO={chest:1,abdomen:1,pelvis:1,neck:1},LIMB={shoulder:1,arm:1,leg:1};
+/* anchors of one zone point: [{p:[x,y,z],n:[nx,ny,nz]}] */
+function anchors(key,pt,kind){var x=pt[0],y=pt[1],z=pt[2],tag=pt[3],out=[];
+ var NR={F:[0,0,1],B:[0,0,-1],T:[0,1,0],R:[-1,0,0],L:[1,0,0]};function add(p,n){out.push({p:p,n:n||NR[tag]||nearN(p)})}
+ if(TORSO[key]||LIMB[key]){var h=zh(x,y);
+  if(h.length){var fi=0,bd=9;h.forEach(function(v,i){if(Math.abs(v-z)<bd){bd=Math.abs(v-z);fi=i}});
+   if(tag==="B"){add([x,y,h[h.length-1]],[0,0,-1]);}
+   else if(tag==="F"){var f=TORSO[key]?h[0]:(bd<.06?h[fi]:z);var fj=TORSO[key]?0:fi;add([x,y,f],[0,0,1]);var bk=TORSO[key]?(h.length>1?h[h.length-1]:undefined):h[fj+1];if(bk!==undefined&&f-bk<.5&&f-bk>.02)add([x,y,bk],[0,0,-1])}
+   else add([x,y,z])}
+  else add([x,y,z]);
+  if(kind==="L"){var zf=out[0].p[2],zb=out.length>1?out[1].p[2]:zf-(LIMB[key]?.08:.18),zm=(zf+zb)/2;
+   [1,-1].forEach(function(s){var hx=hits(0,y,zm).filter(function(v){return v*s>(TORSO[key]?.02:Math.abs(x)-.1)&&(TORSO[key]?true:Math.abs(v-x)<.2)});if(!hx.length)return;
+    var xv=TORSO[key]?hx[s>0?hx.length-1:0]:hx[s>0?0:hx.length-1];
+    if(TORSO[key]){var cand=hx.filter(function(v){return v*s>.02});cand.sort(function(a,b){return Math.abs(a)-Math.abs(b)});xv=cand[0]}
+    if(xv!==undefined)add([xv,y,zm],[s,0,0])});if(LIMB[key]&&out.length&&out[out.length-1].n[0]===0)add([x,y,zm],[x<0?-1:1,0,0])}
+ }else if(key==="head"&&Math.abs(x)<.03&&tag!=="L"){add([x,y,z])}
+ else{add([x,y,z]);
+  if(key==="head"&&Math.abs(x)<.035){var h2=zh(0,y);if(h2.length>1){add([0,y,h2[0]],[0,0,1]);add([0,y,h2[h2.length-1]],[0,0,-1])}}}
+ return out}
+function rotY(v,a){var c=Math.cos(a),s=Math.sin(a);return[v[0]*c+v[2]*s,v[1],-v[0]*s+v[2]*c]}
+window.Z3W=function(key,pid){
  var Z=window.CLZ3&&CLZ3[key],sch=window.CLZS&&CLZS[key];if(!Z||!sch||!window.CLM||!window.CL3Z)return null;
+ var kind=window.CLVW?CLVW(pid):"F";
  var wrap=document.createElement("div");wrap.className="zwrap z3w";wrap.style.position="relative";
  var st=null;try{st=CL3Z.create(wrap,{})}catch(e){st=null}if(!st)return null;
- if(!document.getElementById("z3css")){var sy=document.createElement("style");sy.id="z3css";sy.textContent=".z3w .zz{fill:rgba(129,140,248,.25);stroke:#c7d2fe;stroke-width:2;stroke-dasharray:4 3}.z3w .zz.ok{fill:rgba(52,211,153,.4);stroke:#34d399;stroke-dasharray:0}.z3w .zz.no{fill:rgba(251,113,133,.4);stroke:#fb7185;stroke-dasharray:0}.z3w .zz.sel{fill:rgba(34,211,238,.45);stroke:#22d3ee;stroke-dasharray:0;stroke-width:2.5}.z3w .zz.dim{opacity:.25}.z3w .zlb{font-size:11px}";document.head.appendChild(sy)}
+ if(!document.getElementById("z3css")){var sy=document.createElement("style");sy.id="z3css";sy.textContent=".z3w .zz{fill:rgba(129,140,248,.25);stroke:#c7d2fe;stroke-width:2;stroke-dasharray:4 3}.z3w .zz.ok{fill:rgba(52,211,153,.4);stroke:#34d399;stroke-dasharray:0}.z3w .zz.no{fill:rgba(251,113,133,.4);stroke:#fb7185;stroke-dasharray:0}.z3w .zz.sel{fill:rgba(34,211,238,.45);stroke:#22d3ee;stroke-dasharray:0;stroke-width:2.5}.z3w .zz.dim{opacity:.25}.z3w .zlb{font-size:11px}.z3w .vtag{position:absolute;right:10px;top:8px;background:rgba(11,16,32,.8);color:#e0e7ff;border:1px solid rgba(255,255,255,.25);border-radius:9px;padding:3px 9px;font-size:12px;pointer-events:none}";document.head.appendChild(sy)}
  var NS="http://www.w3.org/2000/svg",cv=st.canvas;cv.style.display="block";cv.style.margin="0 auto";wrap.appendChild(cv);
  var ov=document.createElementNS(NS,"svg");ov.setAttribute("class","z3o");ov.style.cssText="position:absolute;left:0;top:0;pointer-events:none;overflow:visible";wrap.appendChild(ov);
- var NR={F:[0,0,1],B:[0,0,-1],T:[0,1,0],R:[-1,0,0],L:[1,0,0]},cs={},lb={},W=300,Hh=400;
- Object.keys(Z.pt).forEach(function(k){var c=document.createElementNS(NS,"circle");c.setAttribute("class","zz");c.setAttribute("data-z",k);c.setAttribute("r","13");c.style.pointerEvents="all";ov.appendChild(c);cs[k]=c});
+ var cs={},lb={},W=300,Hh=400,AN={};
+ /* view */
+ var v0=Z.v,fp=v0.p||0,ang=v0.a,keys=Object.keys(Z.pt),xs=0;keys.forEach(function(k){xs+=Z.pt[k][0]});var side=(xs/keys.length)<0?1:-1;
+ var firstTag=Z.pt[keys[0]][3],spec=(key==="foot"||key==="hand");
+ if(key==="foot"){if(kind==="L"){ang=(firstTag==="L")?-Math.PI/2:Math.PI/2;fp=0}}
+ else if(key==="hand"){if(kind==="L"){ang=side*Math.PI/2;fp=0;v0={a:ang,p:0,f:v0.f,zm:4}}}
+ else{var base=key==="head"?(kind==="L"||kind==="OF"||kind==="OB"?-Math.PI/2:0):0;
+  if(kind==="F"){ang=0;fp=v0.p||0}else if(kind==="B"){ang=Math.PI;fp=0}else if(kind==="L"){ang=key==="head"?-Math.PI/2:(key==="arm"||key==="shoulder"?(side>0?Math.PI/2:-Math.PI/2):-Math.PI/2);fp=0}
+  else if(kind==="OF"){ang=side*Math.PI/4;fp=0}else if(kind==="OB"){ang=Math.PI-side*Math.PI/4;fp=0}}
+ var ff=v0.f;if(kind==="L"&&(TORSO_K[key]))ff=[v0.f[0],v0.f[1],-0.1];v0={a:ang,p:fp,f:ff,zm:v0.zm};
+ keys.forEach(function(k){AN[k]=anchors(key,Z.pt[k],kind);var c=document.createElementNS(NS,"circle");c.setAttribute("class","zz");c.setAttribute("data-z",k);c.setAttribute("r","13");c.style.pointerEvents="all";ov.appendChild(c);cs[k]=[c];
+  for(var j=1;j<AN[k].length;j++){var c2=c.cloneNode(false);ov.appendChild(c2);cs[k].push(c2)}});
  var rb=document.createElement("button");rb.textContent="\u21bb";rb.setAttribute("aria-label","لف المجسم");rb.style.cssText="position:absolute;left:14px;bottom:14px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(11,16,32,.75);color:#fff;font-size:22px;line-height:1";
  rb.onclick=function(){st.turnBy(Math.PI)};wrap.appendChild(rb);
- st.spin(false);st.view(Z.v);
- st.onframe=function(){Object.keys(Z.pt).forEach(function(k){var p=Z.pt[k],a=st.project(p),f=st.facing(NR[p[3]])>.12,c=cs[k],ox=cv.offsetLeft,oy=cv.offsetTop;
-  c.setAttribute("cx",a.x+ox);c.setAttribute("cy",a.y+oy);c.style.display=f?"":"none";
-  var t=lb[k];if(t){t.setAttribute("x",Math.max(60,Math.min(W-60,a.x+ox)));t.setAttribute("y",a.y+oy-17);t.style.display=f?"":"none"}})};
- wrap.__z3=true;
+ var vt=document.createElement("div");vt.className="vtag";vt.setAttribute("dir","rtl");vt.textContent=window.CLVN?CLVN[kind]:"";wrap.appendChild(vt);
+ st.spin(false);st.view(v0);
+ function vis(a){var an=st.angle(),sp=Math.sin(fp),cp=Math.cos(fp),cam=rotY([0,sp,cp],-an);return a.n[0]*cam[0]+a.n[1]*cam[1]+a.n[2]*cam[2]}
+ st.onframe=function(){var ox=cv.offsetLeft,oy=cv.offsetTop;keys.forEach(function(k){var best=-9;AN[k].forEach(function(a,j){var pr=st.project(a.p),d=vis(a),c=cs[k][j],f=d>.35;c.setAttribute("cx",pr.x+ox);c.setAttribute("cy",pr.y+oy);c.style.display=f?"":"none";if(d>best){best=d;AN[k].top=a}a.pr=pr;a.f=f});
+  var t=lb[k];if(t){var s=null;AN[k].forEach(function(a){if(a.f&&!s)s=a});if(s){t.setAttribute("x",Math.max(60,Math.min(W-60,s.pr.x+ox)));t.setAttribute("y",s.pr.y+oy-17);t.style.display=""}else t.style.display="none"}})};
+ wrap.__z3=true;wrap.__kind=kind;wrap.__AN=AN;wrap.__ang=ang;
  wrap.__go=function(){var tries=0;(function size(){var w=wrap.clientWidth;if(!w&&tries++<30){return setTimeout(size,50)}
   W=Math.max(240,w-16);Hh=Math.round(Math.min(470,Math.max(320,window.innerHeight*.58)));st.size(W,Hh);ov.setAttribute("width",W);ov.setAttribute("height",Hh);
   ov.style.left="0";ov.style.top="0";rb.style.bottom="14px"})()};
- wrap.__lab=function(zs){var first=null;zs.forEach(function(zx){var z=sch.zones[zx],p=Z.pt[zx];if(!z||!p)return;if(!first)first=p;
+ wrap.__lab=function(zs){var first=null;zs.forEach(function(zx){var z=sch.zones[zx],p=Z.pt[zx];if(!z||!p)return;if(!first)first=zx;
    var t=document.createElementNS(NS,"text");t.setAttribute("class","zlb");t.style.fontSize="11px";t.textContent=z.n;ov.appendChild(t);lb[zx]=t});
-  if(first&&st.facing(NR[first[3]])<=.12)st.turnBy(Math.PI)};
+  if(first){var any=AN[first].some(function(a){return vis(a)>.35});if(!any)st.turnBy(Math.PI)}};
  return wrap};
+})();
