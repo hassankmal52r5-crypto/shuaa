@@ -233,7 +233,7 @@ function prep(){D=CLD.filter(function(p){return !p.b});D.forEach(function(p){BY[
 function uniq(p){return NC[p.n]===1}
 function loadJS(f){return new Promise(function(res,rej){var s=document.createElement("script");s.src=(f.charAt(0)==="."?f:BASE+f);s.crossOrigin="anonymous";s.onload=res;s.onerror=function(){rej(f)};document.head.appendChild(s)})}
 function boot(){app.innerHTML='<div class="load"><div class="spin"></div><b>بنجهّز منهج كلارك</b><p class="sub" id="lp">0 / '+FILES.length+'</p><p class="sub">أول مرة بس، بعدها بيشتغل بدون نت</p></div>';
- var n=0;return FILES.reduce(function(pr,f){return pr.then(function(){return loadJS(f)}).then(function(){n++;var e=$("#lp");if(e)e.textContent=n+" / "+FILES.length})},Promise.resolve()).then(prep)}
+ var n=0;return FILES.reduce(function(pr,f){return pr.then(function(){return loadJS(f)}).then(function(){n++;var e=$("#lp");if(e)e.textContent=n+" / "+FILES.length})},Promise.resolve()).then(prep).then(function(){loadJS("mesh.js").catch(function(){})})}
 
 /* ---------- router ---------- */
 var cur=null,depth=0;
@@ -302,11 +302,12 @@ function build(k){var i=k.indexOf("|"),t=k.slice(0,i),id=k.slice(i+1);
 function gen(types,reg,n){var pool=shuf(D.filter(function(p){return !reg||p.r===reg})),out=[],used={},tries=0,i=0;
  while(out.length<n&&tries<n*40){tries++;var p=pool[i++%pool.length],t=types[Math.floor(Math.random()*types.length)];var key=t+"|"+p.id;if(used[key])continue;var q=TYPES[t](p);if(q){used[key]=1;out.push(q)}}return out}
 function genZone(reg,n){var pool=shuf(D.filter(function(p){return window.CLZN&&CLZN[p.id]&&(!reg||p.r===reg)})),out=[];for(var i=0;i<pool.length&&out.length<n;i++){var q=TYPES.zone(pool[i]);if(q)out.push(q)}return out}
-function zoneUI(q,ob,cb){var sch=CLZS[q.zs],wrap=h("div","zwrap");var s='<svg viewBox="'+sch.vb+'" class="zsvg" dir="ltr">'+sch.art;
+function zlab(wrap,sch,zs){if(wrap.__lab){wrap.__lab(zs);return}zs.forEach(function(zx){var zn=sch.zones[zx],cx=zn.c?zn.c[0]:zn.q[0]+zn.q[2]/2,cy=zn.c?zn.c[1]-zn.c[2]-4:zn.q[1]-4;var t=document.createElementNS("http://www.w3.org/2000/svg","text");t.setAttribute("x",cx);t.setAttribute("y",cy);t.setAttribute("class","zlb");t.textContent=zn.n;wrap.querySelector("svg").appendChild(t)})}
+function zoneUI(q,ob,cb){var sch=CLZS[q.zs],wrap=(window.Z3W&&Z3W(q.zs))||h("div","zwrap");var s='<svg viewBox="'+sch.vb+'" class="zsvg" dir="ltr">'+sch.art;
  Object.keys(sch.zones).forEach(function(z){var zn=sch.zones[z];s+=zn.c?'<circle class="zz" data-z="'+z+'" cx="'+zn.c[0]+'" cy="'+zn.c[1]+'" r="'+zn.c[2]+'"/>':'<rect class="zz" data-z="'+z+'" x="'+zn.q[0]+'" y="'+zn.q[1]+'" width="'+zn.q[2]+'" height="'+zn.q[3]+'" rx="7"/>'});
- s+="</svg>";wrap.innerHTML=s;ob.appendChild(wrap);app.appendChild(h("p","sub","المناطق المتاحة متعلّمة بالخط المتقطع. الرسم تخطيطي مش صورة حقيقية."));
+ s+="</svg>";if(!wrap.__z3)wrap.innerHTML=s;ob.appendChild(wrap);if(wrap.__z3)wrap.__go();app.appendChild(h("p","sub",wrap.__z3?"المناطق المتاحة متعلّمة بدواير على المجسم. لف المجسم بصباعك أو بزر ↻ عشان تشوف الضهر.":"المناطق المتاحة متعلّمة بالخط المتقطع. الرسم تخطيطي مش صورة حقيقية."));
  wrap.querySelectorAll(".zz").forEach(function(el){el.addEventListener("click",function(){var z=el.getAttribute("data-z");cb(z,function(ok){wrap.querySelectorAll(".zz").forEach(function(x){var zx=x.getAttribute("data-z"),good=q.zz.indexOf(zx)>-1;x.classList.add(good?"ok":(zx===z?"no":"dim"))});
-  q.zz.forEach(function(zx){var zn=sch.zones[zx],cx=zn.c?zn.c[0]:zn.q[0]+zn.q[2]/2,cy=zn.c?zn.c[1]-zn.c[2]-4:zn.q[1]-4;var t=document.createElementNS("http://www.w3.org/2000/svg","text");t.setAttribute("x",cx);t.setAttribute("y",cy);t.setAttribute("class","zlb");t.textContent=zn.n;wrap.querySelector("svg").appendChild(t)})})})})}
+  zlab(wrap,sch,q.zz)})})})}
 var M1=["img","img","photo","photo","cp","ir","sid"],M2=["ipos","ipos","iqa","iqa","crit","cr"];
 function genCases(reg,n){var out=[],gs=[],ik=Object.keys(IND.t).filter(function(g){return D.some(function(p){return p.g===g&&(!reg||p.r===reg)})});
  var inds=[];ik.forEach(function(g){IND.t[g].r.forEach(function(x){if(indQ(x))inds.push([g,x])})});inds=shuf(inds);
@@ -357,9 +358,9 @@ function simCase(){app.innerHTML="";var c=SIM.cases[SIM.i];if(!c)return simResul
  app.appendChild(h("div","stp","<u>1</u>وضع المريض"));var ob=h("div","opts");app.appendChild(ob);var L=["أ","ب","ج","د"];
  qp.opts.forEach(function(o,i){var b=h("button","opt",'<span class="l">'+L[i]+'</span><span class="t" dir="auto">'+esc(o.t)+'</span>');b.onclick=function(){if(done)return;selP=i;ob.querySelectorAll(".opt").forEach(function(x,j){x.classList.toggle("sel",j===i)});chk()};ob.appendChild(b)});
  app.appendChild(h("div","stp","<u>2</u>نقطة التمركز (الشعاع المركزي)"));
- var wrap=h("div","zwrap"),sv='<svg viewBox="'+sch.vb+'" class="zsvg" dir="ltr">'+sch.art;
+ var wrap=(window.Z3W&&Z3W(qz.zs))||h("div","zwrap"),sv='<svg viewBox="'+sch.vb+'" class="zsvg" dir="ltr">'+sch.art;
  Object.keys(sch.zones).forEach(function(z){var zn=sch.zones[z];sv+=zn.c?'<circle class="zz" data-z="'+z+'" cx="'+zn.c[0]+'" cy="'+zn.c[1]+'" r="'+zn.c[2]+'"/>':'<rect class="zz" data-z="'+z+'" x="'+zn.q[0]+'" y="'+zn.q[1]+'" width="'+zn.q[2]+'" height="'+zn.q[3]+'" rx="7"/>'});
- wrap.innerHTML=sv+"</svg>";app.appendChild(wrap);app.appendChild(h("p","sub","المس المنطقة (تقدر تغيّرها قبل ما تعرّض). الرسم تخطيطي مش صورة حقيقية."));
+ if(!wrap.__z3)wrap.innerHTML=sv+"</svg>";app.appendChild(wrap);if(wrap.__z3)wrap.__go();app.appendChild(h("p","sub",wrap.__z3?"المس المنطقة على المجسم (تقدر تغيّرها قبل ما تعرّض). لف المجسم بصباعك أو بزر ↻ عشان تشوف الضهر.":"المس المنطقة (تقدر تغيّرها قبل ما تعرّض). الرسم تخطيطي مش صورة حقيقية."));
  wrap.querySelectorAll(".zz").forEach(function(el){el.addEventListener("click",function(){if(done)return;selZ=el.getAttribute("data-z");wrap.querySelectorAll(".zz").forEach(function(x){x.classList.toggle("sel",x===el)});chk()})});
  app.appendChild(h("div","stp","<u>3</u>عوامل التعريض"));app.appendChild(fi);
  app.appendChild(h("p","sub","اكتب الأرقام بس (kVp و mAs و SID بالسنتيمتر)."));
@@ -369,7 +370,7 @@ function simCase(){app.innerHTML="";var c=SIM.cases[SIM.i];if(!c)return simResul
   var vk=num(fi.querySelectorAll("input")[0].value),vm=num(fi.querySelectorAll("input")[1].value),vs=num(fi.querySelectorAll("input")[2].value);
   var okP=selP===qp.a,okZ=qz.zz.indexOf(selZ)>-1,okK=inr(vk,cor[0]),okM=inr(vm,cor[1]),okS=vs===+cor[2];
   wrap.querySelectorAll(".zz").forEach(function(x){var zx=x.getAttribute("data-z");x.classList.remove("sel");x.classList.add(qz.zz.indexOf(zx)>-1?"ok":(zx===selZ?"no":"dim"))});
-  qz.zz.forEach(function(zx){var zn=sch.zones[zx],cx=zn.c?zn.c[0]:zn.q[0]+zn.q[2]/2,cy=zn.c?zn.c[1]-zn.c[2]-4:zn.q[1]-4;var t=document.createElementNS("http://www.w3.org/2000/svg","text");t.setAttribute("x",cx);t.setAttribute("y",cy);t.setAttribute("class","zlb");t.textContent=zn.n;wrap.querySelector("svg").appendChild(t)});
+  zlab(wrap,sch,qz.zz);
   ob.querySelectorAll(".opt").forEach(function(x,j){x.classList.remove("sel");x.classList.add(j===qp.a?"ok":j===selP?"no":"dim")});
   var pg=" &middot; كلارك ص."+(p.pg||"?"),wk="جدول شغلك (مش من كلارك)";
   var B=function(v){return '<bdi dir="ltr">'+esc(v)+'</bdi>'},iv=fi.querySelectorAll("input");
