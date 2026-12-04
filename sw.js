@@ -1,4 +1,4 @@
-const V="shuaa-v3";
+const V="shuaa-v4";
 const BASE="https://hassankmal52r5-crypto.github.io/clark-pos/";
 const LOCAL=["./","./index.html","./manifest.webmanifest","./zones.js"];
 const REMOTE=["data.js","ind.js","ph.js","rad.js"].map(f=>BASE+f);
